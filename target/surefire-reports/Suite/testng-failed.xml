@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="TestComponent.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="Loam Dept(failed)" verbose="0">
+    <classes>
+      <class name="pageobjectclasses.TestCase2Error">
+        <methods>
+          <include name="LaunchApplication"/>
+          <include name="testcaseerror"/>
+        </methods>
+      </class> <!-- pageobjectclasses.TestCase2Error -->
+      <class name="pageobjectclasses.TestCase">
+        <methods>
+          <include name="testcase" invocation-numbers="1"/>
+          <include name="OrderHistory"/>
+          <include name="LaunchApplication"/>
+        </methods>
+      </class> <!-- pageobjectclasses.TestCase -->
+    </classes>
+  </test> <!-- Loam Dept(failed) -->
+</suite> <!-- Failed suite [Suite] -->

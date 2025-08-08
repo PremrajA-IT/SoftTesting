@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Loam Dept">
+		<classes>
+			<class name="Day1.TestngAnnotation" />
+			<class name="Day1.Tescase3">
+				<methods>
+					<include name="case0"/>
+				</methods>
+			</class>
+		</classes>
+	</test> <!--
+	Test -->
+
+
+	<test name="Login">
+		<classes>
+			<class name="Day1.TestCase4">
+				<methods>
+					<exclude name="mobLogin" /> <!-- mobLogin.*   means method start with mobLogin all exclude-->
+				</methods>
+			</class>
+		</classes>
+
+	</test>
+
+</suite> <!--
+Suite -->
