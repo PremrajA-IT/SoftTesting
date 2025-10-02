@@ -3,15 +3,15 @@
 <suite name="Suite">
 	<listeners>
 		<listener class-name="TestComponent.Listeners"></listener>
-
 	</listeners>
-
 	<test thread-count="5" name="Loam Dept">
 		<classes>
-			<class name="pageobjectclasses.TestCase" />	
-			<class name="pageobjectclasses.TestCase2Error" />			
+			<class name="pageobjectclasses.TestCase"/>	
+			<class name="pageobjectclasses.TestCase2Error"/>			
 		</classes>
-	</test> <!--
+	</test>
+	<!--
 	Test -->
-</suite> <!--
+</suite>
+ <!--
 Suite -->
